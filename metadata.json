@@ -1,0 +1,6 @@
+{
+  "name": "UrbanPulse AI - Civic Intelligence & Automated Response System",
+  "description": "Location-Aware Civic Intelligence & Automated Response System for infrastructure issues with Role-Based Access Control (Citizen/Officer/Admin), Level 0-3 AI SLA Escalation Engine, computer vision analysis, and Tamil Nadu live risk map.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
